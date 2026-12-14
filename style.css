@@ -1,0 +1,133 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+ul li a {
+  text-decoration: none;
+}
+
+ul li a:hover {
+  /* color: aqua;
+    text-transform: uppercase; */
+  text-decoration: 2px underline orange;
+}
+
+nav ul li {
+  display: inline;
+  margin-left: 20px;
+  font-size: 18px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+nav div .avatar {
+  width: 40px;
+  height: 40px;
+}
+
+hr {
+  margin-left: 100px;
+  margin-right: 100px;
+  margin-top: 30px;
+}
+
+main {
+  display: flex;
+  margin: 50px;
+  justify-content: space-between;
+}
+
+main header {
+  margin-right: 50px;
+}
+
+main header .big {
+  width: 400px;
+  height: 400px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+header .small img {
+  width: 90px;
+  height: 90px;
+  padding: 10px;
+  border-radius: 18px;
+}
+
+header .small .chosen {
+  border: 1.5px solid orange;
+  padding: 0;
+  width: 80px;
+  height: 80px;
+}
+
+main .text .one {
+  text-transform: uppercase;
+  color: gray;
+  letter-spacing: 3px;
+}
+
+main .text h1 {
+  font-size: 40px;
+  width: 50%;
+  margin-top: 20px;
+  margin-bottom: 30px;
+}
+
+main .text .more {
+  color: gray;
+  width: 60%;
+  line-height: 1.4;
+}
+
+main .text b {
+  font-size: 25px;
+}
+
+main .text span {
+  background-color: darkblue;
+  color: white;
+  margin-left: 10px;
+  padding: 3px 10px;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.slash {
+  text-decoration: line-through;
+  color: gray;
+}
+
+main .text .counter {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  border-radius: 12px;
+  padding-left: 10px;
+  width: 130px;
+  height: 50px;
+  background-color: rgb(184, 182, 182);
+}
+
+main .text aside {
+  display: flex;
+  margin-top: 30px;
+}
+
+main .text aside .cart {
+  background-color: orange;
+  color: black;
+  font-weight: bold;
+  width: 150px;
+  margin-left: 20px;
+  text-align: center;
+  padding-top: 10px;
+  border-radius: 10px;
+}
